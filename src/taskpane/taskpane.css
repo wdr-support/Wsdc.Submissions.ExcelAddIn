@@ -1,0 +1,261 @@
+/*
+ * WSDC Submissions Excel Add-in Styles
+ */
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", "Segoe UI Web (West European)", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", sans-serif;
+}
+
+/* Header */
+.app-header {
+    background: linear-gradient(135deg, #0078d4 0%, #106ebe 100%);
+    color: white;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.app-header img {
+    border-radius: 8px;
+}
+
+.app-header h1 {
+    margin: 0;
+    color: white;
+}
+
+/* Main Content */
+.app-main {
+    padding: 20px;
+    overflow-y: auto;
+    height: calc(100vh - 100px);
+}
+
+/* Sections */
+.config-section,
+.actions-section,
+.status-section,
+.response-section {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #f3f2f1;
+    border-radius: 4px;
+}
+
+.config-section h2,
+.response-section h2 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: #323130;
+}
+
+/* Form Group */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #323130;
+    font-weight: 600;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #8a8886;
+    border-radius: 2px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #0078d4;
+    box-shadow: 0 0 0 1px #0078d4;
+}
+
+/* Action Buttons */
+.actions-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.action-button {
+    width: 100%;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.ms-Button--primary {
+    background-color: #0078d4;
+    color: white;
+}
+
+.ms-Button--primary:hover:not(:disabled) {
+    background-color: #106ebe;
+}
+
+.ms-Button--primary:disabled {
+    background-color: #c8c6c4;
+    color: #a19f9d;
+    cursor: not-allowed;
+}
+
+/* Status Indicator */
+.status-section {
+    background: #fff;
+    border: 1px solid #edebe9;
+}
+
+.status-indicator {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.spinner {
+    width: 20px;
+    height: 20px;
+    border: 3px solid #f3f2f1;
+    border-top: 3px solid #0078d4;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Response Content */
+.response-section {
+    background: #fff;
+    border: 1px solid #edebe9;
+}
+
+.response-content {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Success Message */
+.success-message {
+    padding: 15px;
+    background: #dff6dd;
+    border-left: 4px solid #107c10;
+    border-radius: 2px;
+    color: #323130;
+}
+
+.success-message h3 {
+    margin: 0 0 10px 0;
+    color: #107c10;
+}
+
+/* Error Message */
+.error-message {
+    padding: 15px;
+    background: #fde7e9;
+    border-left: 4px solid #d13438;
+    border-radius: 2px;
+    color: #323130;
+    margin-bottom: 10px;
+}
+
+.error-message h3 {
+    margin: 0 0 10px 0;
+    color: #d13438;
+}
+
+.error-list {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0 0;
+}
+
+.error-list li {
+    padding: 8px;
+    margin-bottom: 5px;
+    background: #fff;
+    border-radius: 2px;
+    font-size: 13px;
+}
+
+.error-severity {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 2px;
+    font-size: 11px;
+    font-weight: 600;
+    margin-right: 8px;
+}
+
+.error-severity.critical {
+    background: #d13438;
+    color: white;
+}
+
+.error-severity.error {
+    background: #f3d6d8;
+    color: #d13438;
+}
+
+.error-severity.warning {
+    background: #fff4ce;
+    color: #8a8886;
+}
+
+.error-severity.info {
+    background: #cfe4fa;
+    color: #0078d4;
+}
+
+/* Summary Stats */
+.summary-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.stat-card {
+    padding: 10px;
+    background: #f3f2f1;
+    border-radius: 2px;
+    text-align: center;
+}
+
+.stat-value {
+    font-size: 24px;
+    font-weight: 600;
+    color: #0078d4;
+}
+
+.stat-label {
+    font-size: 12px;
+    color: #605e5c;
+    margin-top: 5px;
+}
+
+b {
+    font-weight: bold;
+}

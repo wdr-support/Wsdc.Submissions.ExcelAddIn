@@ -1,0 +1,139 @@
+# ===========================
+# Node.js Dependencies
+# ===========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# ===========================
+# Build Outputs
+# ===========================
+dist/
+lib/
+lib-amd/
+*.js.map
+*.css.map
+
+# ===========================
+# TypeScript
+# ===========================
+*.tsbuildinfo
+*.d.ts.map
+
+# ===========================
+# Office Add-in Specific
+# ===========================
+# SSL certificates for local development
+*.pfx
+*.p12
+*.key
+*.crt
+*.pem
+.office-addin-dev-certs/
+
+# ===========================
+# Environment & Config
+# ===========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.local.json
+
+# ===========================
+# IDE & Editors
+# ===========================
+# VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.json
+*.code-workspace
+
+# JetBrains IDEs
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ===========================
+# OS Files
+# ===========================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.directory
+
+# ===========================
+# Logs & Temporary Files
+# ===========================
+logs/
+*.log
+*.tmp
+*.temp
+.cache/
+.temp/
+
+# ===========================
+# Python (for scripts)
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# ===========================
+# Testing & Coverage
+# ===========================
+coverage/
+.nyc_output/
+*.lcov
+.jest/
+
+# ===========================
+# Package Manager Locks
+# ===========================
+# Uncomment if you want to ignore lock files
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# ===========================
+# Misc
+# ===========================
+.npm
+.eslintcache
+.node_repl_history
+.yarn-integrity
+.parcel-cache
+

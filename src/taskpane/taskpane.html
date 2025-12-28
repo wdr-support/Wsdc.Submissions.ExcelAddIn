@@ -1,0 +1,78 @@
+<!-- Copyright (c) Microsoft Corporation. All rights reserved. Licensed under the MIT License. -->
+<!-- This file shows how to design a first-run page that provides a welcome screen to the user about the features of the add-in. -->
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>WSDC Submissions</title>
+
+    <!-- Office JavaScript API -->
+    <script type="text/javascript" src="https://appsforoffice.microsoft.com/lib/1.1/hosted/office.js"></script>
+
+    <!-- For more information on Fluent UI, visit https://developer.microsoft.com/fluentui#/. -->
+    <link rel="stylesheet" href="https://static2.sharepointonline.com/files/fabric/office-ui-fabric-core/11.0.0/css/fabric.min.css"/>
+
+    <!-- Template styles -->
+    <link href="taskpane.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body class="ms-font-m ms-Fabric">
+    <header class="app-header">
+        <img width="60" height="60" src="../../assets/logo-filled.png" alt="WSDC" title="WSDC" />
+        <h1 class="ms-font-xl">WSDC Submissions</h1>
+    </header>
+
+    <main id="app-body" class="app-main">
+        <!-- API Configuration Section -->
+        <section class="config-section">
+            <h2 class="ms-font-l">API Configuration</h2>
+            <div class="form-group">
+                <label for="apiKey" class="ms-font-m">API Key:</label>
+                <input
+                    type="password"
+                    id="apiKey"
+                    class="ms-TextField-field"
+                    placeholder="Enter your API key"
+                    autocomplete="off"
+                />
+            </div>
+        </section>
+
+        <!-- Actions Section -->
+        <section class="actions-section">
+            <button id="validateBtn" class="ms-Button ms-Button--primary action-button">
+                <span class="ms-Button-icon">
+                    <i class="ms-Icon ms-Icon--CheckMark"></i>
+                </span>
+                <span class="ms-Button-label">Validate Data</span>
+            </button>
+
+            <button id="submitBtn" class="ms-Button ms-Button--primary action-button" disabled>
+                <span class="ms-Button-icon">
+                    <i class="ms-Icon ms-Icon--Upload"></i>
+                </span>
+                <span class="ms-Button-label">Submit Results</span>
+            </button>
+        </section>
+
+        <!-- Status Indicator -->
+        <section id="statusSection" class="status-section" style="display: none;">
+            <div id="statusIndicator" class="status-indicator">
+                <div class="spinner"></div>
+                <span id="statusText" class="ms-font-m">Processing...</span>
+            </div>
+        </section>
+
+        <!-- Response Area -->
+        <section id="responseSection" class="response-section" style="display: none;">
+            <h2 class="ms-font-l">Response</h2>
+            <div id="responseContent" class="response-content"></div>
+        </section>
+    </main>
+</body>
+
+</html>
